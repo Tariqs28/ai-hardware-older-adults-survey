@@ -85,13 +85,6 @@ To build the paper itself: `cd 1_Paper/LaTeX_Source && pdflatex main && bibtex m
 | `9_Original_Materials/` | Original literature workbook (input to `build_workbooks.py`) |
 | `docs/` | README images and the original course submission notes |
 
-## My contribution
-
-<!-- Replace with what you actually did, e.g.: -->
-<!-- - Designed the UTAUT-based questionnaire and barrier items -->
-<!-- - Wrote the analysis pipeline (Friedman, Spearman, Mann-Whitney) and figures -->
-<!-- - Co-wrote Methodology and Results -->
-_To be completed._
 
 ## Limitations
 
