@@ -2,7 +2,7 @@
 
 **A mixed-methods survey study (n = 41, adults aged 65+)**
 
-![Statistics reproduce](https://github.com/YOUR-USERNAME/ai-hardware-older-adults-survey/actions/workflows/verify.yml/badge.svg)
+![Statistics reproduce](https://github.com/Tariqs28/ai-hardware-older-adults-survey/actions/workflows/verify.yml/badge.svg)
 
 Course research project · Human-Machine Interaction · Frankfurt University of Applied Sciences · Summer 2026
 
