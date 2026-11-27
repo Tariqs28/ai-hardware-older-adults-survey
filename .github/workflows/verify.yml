@@ -1,0 +1,19 @@
+name: Verify statistics
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Recompute every statistic in the paper
+        working-directory: 7_Analysis_Code
+        run: python3 verify_statistics.py

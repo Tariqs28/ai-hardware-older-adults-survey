@@ -1,0 +1,667 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{39}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{}, \showDOI{}, and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showDOI}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showDOI #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showDOI      \undefined \def \showDOI       #1{#1}\fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Abdi et~al\mbox{.}(2018)]%
+        {abdi2018scoping}
+\bibfield{author}{\bibinfo{person}{Jordan Abdi}, \bibinfo{person}{Ahmed
+  Al-Hindawi}, \bibinfo{person}{Tiffany Ng}, {and} \bibinfo{person}{Marcela~P.
+  Vizcaychipi}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Scoping Review on the Use of Socially Assistive
+  Robot Technology in Elderly Care}.
+\newblock \bibinfo{journal}{\emph{BMJ Open}} \bibinfo{volume}{8},
+  \bibinfo{number}{2} (\bibinfo{year}{2018}), \bibinfo{pages}{e018815}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1136/bmjopen-2017-018815}
+\showDOI{\tempurl}
+
+
+\bibitem[Arning and Ziefle(2009)]%
+        {arning2009different}
+\bibfield{author}{\bibinfo{person}{Katrin Arning} {and}
+  \bibinfo{person}{Martina Ziefle}.} \bibinfo{year}{2009}\natexlab{}.
+\newblock \showarticletitle{Different Perspectives on Technology Acceptance:
+  The Role of Technology Type and Age}. In \bibinfo{booktitle}{\emph{HCI and
+  Usability for e-Inclusion (USAB 2009)}} \emph{(\bibinfo{series}{Lecture Notes
+  in Computer Science}, Vol.~\bibinfo{volume}{5889})}.
+  \bibinfo{publisher}{Springer}, \bibinfo{pages}{20--41}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1007/978-3-642-10308-7_2}
+\showDOI{\tempurl}
+
+
+\bibitem[Brewer(2022)]%
+        {brewer2022alexa}
+\bibfield{author}{\bibinfo{person}{Robin~N. Brewer}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{``If {Alexa} Knew the State {I} Was in, It Would
+  Cry'': Older Adults' Perspectives of Voice Assistants for Health}. In
+  \bibinfo{booktitle}{\emph{Extended Abstracts of the 2022 CHI Conference on
+  Human Factors in Computing Systems}} \emph{(\bibinfo{series}{CHI EA '22})}.
+  \bibinfo{publisher}{Association for Computing Machinery},
+  \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{1--8}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3491101.3519642}
+\showDOI{\tempurl}
+
+
+\bibitem[Broadbent et~al\mbox{.}(2024)]%
+        {broadbent2024elliq}
+\bibfield{author}{\bibinfo{person}{Elizabeth Broadbent}, \bibinfo{person}{Kate
+  Loveys}, \bibinfo{person}{Gal Ilan}, \bibinfo{person}{Grace Chen},
+  \bibinfo{person}{Meghana~M. Chilukuri}, \bibinfo{person}{Sophia~G. Boardman},
+  \bibinfo{person}{P.~Murali Doraiswamy}, {and} \bibinfo{person}{David
+  Skuler}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{{ElliQ}, an {AI}-Driven Social Robot to Alleviate
+  Loneliness: Progress and Lessons Learned}.
+\newblock \bibinfo{journal}{\emph{The Journal of Aging Research and Lifestyle}}
+   \bibinfo{volume}{13} (\bibinfo{year}{2024}), \bibinfo{pages}{22--28}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.14283/jarlife.2024.2}
+\showDOI{\tempurl}
+
+
+\bibitem[Broady et~al\mbox{.}(2010)]%
+        {broady2010comparison}
+\bibfield{author}{\bibinfo{person}{Tim Broady}, \bibinfo{person}{Amy Chan},
+  {and} \bibinfo{person}{Peter Caputi}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{Comparison of Older and Younger Adults' Attitudes
+  Towards and Abilities with Computers: Implications for Training and
+  Learning}.
+\newblock \bibinfo{journal}{\emph{British Journal of Educational Technology}}
+  \bibinfo{volume}{41}, \bibinfo{number}{3} (\bibinfo{year}{2010}),
+  \bibinfo{pages}{473--485}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1111/j.1467-8535.2008.00914.x}
+\showDOI{\tempurl}
+
+
+\bibitem[Cesta et~al\mbox{.}(2016)]%
+        {cesta2016long}
+\bibfield{author}{\bibinfo{person}{Amedeo Cesta}, \bibinfo{person}{Gabriella
+  Cortellessa}, \bibinfo{person}{Andrea Orlandini}, {and}
+  \bibinfo{person}{Lorenza Tiberio}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Long-Term Evaluation of a Telepresence Robot for
+  the Elderly: Methodology and Ecological Case Study}.
+\newblock \bibinfo{journal}{\emph{International Journal of Social Robotics}}
+  \bibinfo{volume}{8}, \bibinfo{number}{3} (\bibinfo{year}{2016}),
+  \bibinfo{pages}{421--441}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1007/s12369-016-0337-z}
+\showDOI{\tempurl}
+
+
+\bibitem[Chen et~al\mbox{.}(2024)]%
+        {chen2024enhancing}
+\bibfield{author}{\bibinfo{person}{Hui Chen}, \bibinfo{person}{Charles
+  Gouin-Vallerand}, \bibinfo{person}{K{\'e}vin Bouchard},
+  \bibinfo{person}{S{\'e}bastien Gaboury}, \bibinfo{person}{M{\'e}lanie
+  Couture}, \bibinfo{person}{Nathalie Bier}, {and} \bibinfo{person}{Sylvain
+  Giroux}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Enhancing Human Activity Recognition in Smart Homes
+  with Self-Supervised Learning and Self-Attention}.
+\newblock \bibinfo{journal}{\emph{Sensors}} \bibinfo{volume}{24},
+  \bibinfo{number}{3} (\bibinfo{year}{2024}), \bibinfo{pages}{884}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.3390/s24030884}
+\showDOI{\tempurl}
+
+
+\bibitem[Chopik(2016)]%
+        {chopik2016benefits}
+\bibfield{author}{\bibinfo{person}{William~J. Chopik}.}
+  \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{The Benefits of Social Technology Use Among Older
+  Adults Are Mediated by Reduced Loneliness}.
+\newblock \bibinfo{journal}{\emph{Cyberpsychology, Behavior, and Social
+  Networking}} \bibinfo{volume}{19}, \bibinfo{number}{9}
+  (\bibinfo{year}{2016}), \bibinfo{pages}{551--556}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1089/cyber.2016.0151}
+\showDOI{\tempurl}
+
+
+\bibitem[Cotten et~al\mbox{.}(2014)]%
+        {cotten2014internet}
+\bibfield{author}{\bibinfo{person}{Shelia~R. Cotten}, \bibinfo{person}{George
+  Ford}, \bibinfo{person}{Sherry Ford}, {and} \bibinfo{person}{Timothy~M.
+  Hale}.} \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{Internet Use and Depression Among Retired Older
+  Adults in the {United} {States}: A Longitudinal Analysis}.
+\newblock \bibinfo{journal}{\emph{The Journals of Gerontology: Series B}}
+  \bibinfo{volume}{69}, \bibinfo{number}{5} (\bibinfo{year}{2014}),
+  \bibinfo{pages}{763--771}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1093/geronb/gbu018}
+\showDOI{\tempurl}
+
+
+\bibitem[Czaja et~al\mbox{.}(2006)]%
+        {czaja2006factors}
+\bibfield{author}{\bibinfo{person}{Sara~J. Czaja}, \bibinfo{person}{Neil
+  Charness}, \bibinfo{person}{Arthur~D. Fisk}, \bibinfo{person}{Christopher
+  Hertzog}, \bibinfo{person}{Sankaran~N. Nair}, \bibinfo{person}{Wendy~A.
+  Rogers}, {and} \bibinfo{person}{Joseph Sharit}.}
+  \bibinfo{year}{2006}\natexlab{}.
+\newblock \showarticletitle{Factors Predicting the Use of Technology: Findings
+  from the {Center} for {Research} and {Education} on {Aging} and {Technology}
+  {Enhancement} ({CREATE})}.
+\newblock \bibinfo{journal}{\emph{Psychology and Aging}} \bibinfo{volume}{21},
+  \bibinfo{number}{2} (\bibinfo{year}{2006}), \bibinfo{pages}{333--352}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1037/0882-7974.21.2.333}
+\showDOI{\tempurl}
+
+
+\bibitem[Draper and Sorell(2017)]%
+        {draper2017ethical}
+\bibfield{author}{\bibinfo{person}{Heather Draper} {and} \bibinfo{person}{Tom
+  Sorell}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{Ethical Values and Social Care Robots for Older
+  People: An International Qualitative Study}.
+\newblock \bibinfo{journal}{\emph{Ethics and Information Technology}}
+  \bibinfo{volume}{19}, \bibinfo{number}{1} (\bibinfo{year}{2017}),
+  \bibinfo{pages}{49--68}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1007/s10676-016-9413-1}
+\showDOI{\tempurl}
+
+
+\bibitem[Frik et~al\mbox{.}(2019)]%
+        {frik2019privacy}
+\bibfield{author}{\bibinfo{person}{Alisa Frik}, \bibinfo{person}{Leysan
+  Nurgalieva}, \bibinfo{person}{Julia Bernd}, \bibinfo{person}{Joyce Lee},
+  \bibinfo{person}{Florian Schaub}, {and} \bibinfo{person}{Serge Egelman}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Privacy and Security Threat Models and Mitigation
+  Strategies of Older Adults}. In \bibinfo{booktitle}{\emph{Fifteenth Symposium
+  on Usable Privacy and Security (SOUPS 2019)}}. \bibinfo{publisher}{USENIX
+  Association}, \bibinfo{address}{Santa Clara, CA}, \bibinfo{pages}{21--40}.
+\newblock
+\showISBNx{978-1-939133-05-2}
+
+
+\bibitem[Hill et~al\mbox{.}(2015)]%
+        {hill2015older}
+\bibfield{author}{\bibinfo{person}{Rowena Hill}, \bibinfo{person}{Lucy~R.
+  Betts}, {and} \bibinfo{person}{Sarah~E. Gardner}.}
+  \bibinfo{year}{2015}\natexlab{}.
+\newblock \showarticletitle{Older Adults' Experiences and Perceptions of
+  Digital Technology: (Dis)empowerment, Wellbeing, and Inclusion}.
+\newblock \bibinfo{journal}{\emph{Computers in Human Behavior}}
+  \bibinfo{volume}{48} (\bibinfo{year}{2015}), \bibinfo{pages}{415--423}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1016/j.chb.2015.01.062}
+\showDOI{\tempurl}
+
+
+\bibitem[Kim and Choudhury(2021)]%
+        {kim2021exploring}
+\bibfield{author}{\bibinfo{person}{Sunyoung Kim} {and}
+  \bibinfo{person}{Abhishek Choudhury}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Exploring Older Adults' Perception and Use of Smart
+  Speaker-Based Voice Assistants: A Longitudinal Study}.
+\newblock \bibinfo{journal}{\emph{Computers in Human Behavior}}
+  \bibinfo{volume}{124} (\bibinfo{year}{2021}), \bibinfo{pages}{106914}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1016/j.chb.2021.106914}
+\showDOI{\tempurl}
+
+
+\bibitem[Knowles and Hanson(2018)]%
+        {knowles2018wisdom}
+\bibfield{author}{\bibinfo{person}{Bran Knowles} {and}
+  \bibinfo{person}{Vicki~L. Hanson}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{The Wisdom of Older Technology (Non)Users}.
+\newblock \bibinfo{journal}{\emph{Commun. ACM}} \bibinfo{volume}{61},
+  \bibinfo{number}{3} (\bibinfo{year}{2018}), \bibinfo{pages}{72--77}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3179995}
+\showDOI{\tempurl}
+
+
+\bibitem[Liao et~al\mbox{.}(2020)]%
+        {liao2020questioning}
+\bibfield{author}{\bibinfo{person}{Q.~Vera Liao}, \bibinfo{person}{Daniel
+  Gruen}, {and} \bibinfo{person}{Sarah Miller}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Questioning the {AI}: Informing Design Practices
+  for Explainable {AI} User Experiences}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 2020 CHI Conference on Human
+  Factors in Computing Systems}} \emph{(\bibinfo{series}{CHI '20})}.
+  \bibinfo{publisher}{Association for Computing Machinery},
+  \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{1--15}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3313831.3376590}
+\showDOI{\tempurl}
+
+
+\bibitem[Luger and Sellen(2016)]%
+        {luger2016like}
+\bibfield{author}{\bibinfo{person}{Ewa Luger} {and} \bibinfo{person}{Abigail
+  Sellen}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{``Like Having a Really Bad {PA}'': The Gulf Between
+  User Expectation and Experience of Conversational Agents}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 2016 CHI Conference on Human
+  Factors in Computing Systems}} \emph{(\bibinfo{series}{CHI '16})}.
+  \bibinfo{publisher}{Association for Computing Machinery},
+  \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{5286--5297}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/2858036.2858288}
+\showDOI{\tempurl}
+
+
+\bibitem[Lutz and Newlands(2021)]%
+        {lutz2021privacy}
+\bibfield{author}{\bibinfo{person}{Christoph Lutz} {and} \bibinfo{person}{Gemma
+  Newlands}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Privacy and Smart Speakers: A Multi-Dimensional
+  Approach}.
+\newblock \bibinfo{journal}{\emph{The Information Society}}
+  \bibinfo{volume}{37}, \bibinfo{number}{3} (\bibinfo{year}{2021}),
+  \bibinfo{pages}{147--162}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1080/01972243.2021.1897914}
+\showDOI{\tempurl}
+
+
+\bibitem[Mannheim et~al\mbox{.}(2019)]%
+        {mannheim2019inclusion}
+\bibfield{author}{\bibinfo{person}{Ittay Mannheim}, \bibinfo{person}{Ella
+  Schwartz}, \bibinfo{person}{Wanyu Xi}, \bibinfo{person}{Sandra~C. Buttigieg},
+  \bibinfo{person}{Mary McDonnell-Naughton}, \bibinfo{person}{Eveline J.~M.
+  Wouters}, {and} \bibinfo{person}{Yvonne van Zaalen}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Inclusion of Older Adults in the Research and
+  Design of Digital Technology}.
+\newblock \bibinfo{journal}{\emph{International Journal of Environmental
+  Research and Public Health}} \bibinfo{volume}{16}, \bibinfo{number}{19}
+  (\bibinfo{year}{2019}), \bibinfo{pages}{3718}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.3390/ijerph16193718}
+\showDOI{\tempurl}
+
+
+\bibitem[Milos~Nymberg et~al\mbox{.}(2019)]%
+        {nymberg2019having}
+\bibfield{author}{\bibinfo{person}{Veronica Milos~Nymberg},
+  \bibinfo{person}{Beata~Borgstr{\"o}m Bolmsj{\"o}}, \bibinfo{person}{Moa
+  Wolff}, \bibinfo{person}{Susanna Calling}, \bibinfo{person}{Sofia Gerward},
+  {and} \bibinfo{person}{Magnus Sandberg}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{``Having to Learn This so Late in Our Lives'':
+  {S}wedish Elderly Patients' Beliefs, Experiences, Attitudes and Expectations
+  of e-Health in Primary Health Care}.
+\newblock \bibinfo{journal}{\emph{Scandinavian Journal of Primary Health Care}}
+  \bibinfo{volume}{37}, \bibinfo{number}{1} (\bibinfo{year}{2019}),
+  \bibinfo{pages}{41--52}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1080/02813432.2019.1570612}
+\showDOI{\tempurl}
+
+
+\bibitem[Mitzner et~al\mbox{.}(2019)]%
+        {mitzner2019technology}
+\bibfield{author}{\bibinfo{person}{Tracy~L. Mitzner}, \bibinfo{person}{Jyoti
+  Savla}, \bibinfo{person}{Walter~R. Boot}, \bibinfo{person}{Joseph Sharit},
+  \bibinfo{person}{Neil Charness}, \bibinfo{person}{Sara~J. Czaja}, {and}
+  \bibinfo{person}{Wendy~A. Rogers}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Technology Adoption by Older Adults: Findings from
+  the {PRISM} Trial}.
+\newblock \bibinfo{journal}{\emph{The Gerontologist}} \bibinfo{volume}{59},
+  \bibinfo{number}{1} (\bibinfo{year}{2019}), \bibinfo{pages}{34--44}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1093/geront/gny113}
+\showDOI{\tempurl}
+
+
+\bibitem[Mohammad et~al\mbox{.}(2023)]%
+        {mohammad2023enhanced}
+\bibfield{author}{\bibinfo{person}{Zabir Mohammad}, \bibinfo{person}{Arif~Reza
+  Anwary}, \bibinfo{person}{Muhammad~Firoz Mridha},
+  \bibinfo{person}{Md~Sakib~Hossain Shovon}, {and} \bibinfo{person}{Michael
+  Vassallo}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{An Enhanced Ensemble Deep Neural Network Approach
+  for Elderly Fall Detection System Based on Wearable Sensors}.
+\newblock \bibinfo{journal}{\emph{Sensors}} \bibinfo{volume}{23},
+  \bibinfo{number}{10} (\bibinfo{year}{2023}), \bibinfo{pages}{4774}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.3390/s23104774}
+\showDOI{\tempurl}
+
+
+\bibitem[Nickelsen(2019)]%
+        {nickelsen2019infrastructure}
+\bibfield{author}{\bibinfo{person}{Niels Christian~Mossfeldt Nickelsen}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{The Infrastructure of Telecare: Implications for
+  Nursing Tasks and the Nurse-Doctor Relationship}.
+\newblock \bibinfo{journal}{\emph{Sociology of Health \& Illness}}
+  \bibinfo{volume}{41}, \bibinfo{number}{1} (\bibinfo{year}{2019}),
+  \bibinfo{pages}{67--80}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1111/1467-9566.12781}
+\showDOI{\tempurl}
+
+
+\bibitem[Nurgalieva et~al\mbox{.}(2020)]%
+        {nurgalieva2020security}
+\bibfield{author}{\bibinfo{person}{Leysan Nurgalieva}, \bibinfo{person}{David
+  O'Callaghan}, {and} \bibinfo{person}{Gavin Doherty}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Security and Privacy of mHealth Applications: A
+  Scoping Review}.
+\newblock \bibinfo{journal}{\emph{IEEE Access}}  \bibinfo{volume}{8}
+  (\bibinfo{year}{2020}), \bibinfo{pages}{104247--104268}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1109/ACCESS.2020.2999934}
+\showDOI{\tempurl}
+
+
+\bibitem[O'Connor et~al\mbox{.}(2016)]%
+        {oconnor2016understanding}
+\bibfield{author}{\bibinfo{person}{Siobhan O'Connor}, \bibinfo{person}{Peter
+  Hanlon}, \bibinfo{person}{Catherine~A. O'Donnell}, \bibinfo{person}{Sonia
+  Garcia}, \bibinfo{person}{Julie Glanville}, {and} \bibinfo{person}{Frances~S.
+  Mair}.} \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Understanding Factors Affecting Patient and Public
+  Engagement and Recruitment to Digital Health Interventions: A Systematic
+  Review of Qualitative Studies}.
+\newblock \bibinfo{journal}{\emph{BMC Medical Informatics and Decision Making}}
+  \bibinfo{volume}{16}, \bibinfo{number}{1} (\bibinfo{year}{2016}),
+  \bibinfo{pages}{120}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1186/s12911-016-0359-3}
+\showDOI{\tempurl}
+
+
+\bibitem[Papalamprakopoulou et~al\mbox{.}(2024)]%
+        {papalamprakopoulou2024ai}
+\bibfield{author}{\bibinfo{person}{Zoi Papalamprakopoulou},
+  \bibinfo{person}{Dimitrios Stavropoulos}, \bibinfo{person}{Serafeim
+  Moustakidis}, \bibinfo{person}{Dimitrios Avgerinos}, \bibinfo{person}{Michael
+  Efremidis}, {and} \bibinfo{person}{Polydoros~N. Kampaktsis}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Artificial Intelligence-Enabled Atrial Fibrillation
+  Detection Using Smartwatches: Current Status and Future Perspectives}.
+\newblock \bibinfo{journal}{\emph{Frontiers in Cardiovascular Medicine}}
+  \bibinfo{volume}{11} (\bibinfo{year}{2024}), \bibinfo{pages}{1432876}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.3389/fcvm.2024.1432876}
+\showDOI{\tempurl}
+
+
+\bibitem[Peek et~al\mbox{.}(2014)]%
+        {peek2014factors}
+\bibfield{author}{\bibinfo{person}{Sebastiaan T.~M. Peek},
+  \bibinfo{person}{Eveline J.~M. Wouters}, \bibinfo{person}{Joost van Hoof},
+  \bibinfo{person}{Katrien~G. Luijkx}, \bibinfo{person}{Hennie~R. Boeije},
+  {and} \bibinfo{person}{Hubertus J.~M. Vrijhoef}.}
+  \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{Factors Influencing Acceptance of Technology for
+  Aging in Place: A Systematic Review}.
+\newblock \bibinfo{journal}{\emph{International Journal of Medical
+  Informatics}} \bibinfo{volume}{83}, \bibinfo{number}{4}
+  (\bibinfo{year}{2014}), \bibinfo{pages}{235--248}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1016/j.ijmedinf.2014.01.004}
+\showDOI{\tempurl}
+
+
+\bibitem[Piau et~al\mbox{.}(2019)]%
+        {piau2019current}
+\bibfield{author}{\bibinfo{person}{Antoine Piau}, \bibinfo{person}{Katherine
+  Wild}, \bibinfo{person}{Nora Mattek}, {and} \bibinfo{person}{Jeffrey Kaye}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Current State of Digital Biomarker Technologies for
+  Real-Life, Home-Based Monitoring of Cognitive Function for Mild Cognitive
+  Impairment to Mild {Alzheimer} Disease and Implications for Clinical Care:
+  Systematic Review}.
+\newblock \bibinfo{journal}{\emph{Journal of Medical Internet Research}}
+  \bibinfo{volume}{21}, \bibinfo{number}{8} (\bibinfo{year}{2019}),
+  \bibinfo{pages}{e12785}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.2196/12785}
+\showDOI{\tempurl}
+
+
+\bibitem[Portet et~al\mbox{.}(2013)]%
+        {portet2013design}
+\bibfield{author}{\bibinfo{person}{Fran{\c c}ois Portet},
+  \bibinfo{person}{Michel Vacher}, \bibinfo{person}{Caroline Golanski},
+  \bibinfo{person}{Camille Roux}, {and} \bibinfo{person}{Brigitte Meillon}.}
+  \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Design and Evaluation of a Smart Home Voice
+  Interface for the Elderly: Acceptability and Objection Aspects}.
+\newblock \bibinfo{journal}{\emph{Personal and Ubiquitous Computing}}
+  \bibinfo{volume}{17}, \bibinfo{number}{1} (\bibinfo{year}{2013}),
+  \bibinfo{pages}{127--144}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1007/s00779-011-0470-5}
+\showDOI{\tempurl}
+
+
+\bibitem[Pradhan et~al\mbox{.}(2019)]%
+        {pradhan2019phantom}
+\bibfield{author}{\bibinfo{person}{Alisha Pradhan}, \bibinfo{person}{Leah
+  Findlater}, {and} \bibinfo{person}{Amanda Lazar}.}
+  \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{``Phantom Friend'' or ``Just a Box with
+  Information'': Personification and Ontological Categorization of Smart
+  Speaker-Based Voice Assistants by Older Adults}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the ACM on Human-Computer
+  Interaction}} \bibinfo{volume}{3}, \bibinfo{number}{CSCW}, Article
+  \bibinfo{articleno}{214} (\bibinfo{year}{2019}),
+  \bibinfo{numpages}{21}~pages.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1145/3359316}
+\showDOI{\tempurl}
+
+
+\bibitem[Schlomann et~al\mbox{.}(2020)]%
+        {schlomann2020use}
+\bibfield{author}{\bibinfo{person}{Anna Schlomann}, \bibinfo{person}{Alexander
+  Seifert}, \bibinfo{person}{Susanne Zank}, \bibinfo{person}{Christiane
+  Woopen}, {and} \bibinfo{person}{Christian Rietz}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Use of Information and Communication Technology
+  ({ICT}) Devices Among the Oldest-Old: Loneliness, Anomie, and Autonomy}.
+\newblock \bibinfo{journal}{\emph{Innovation in Aging}} \bibinfo{volume}{4},
+  \bibinfo{number}{2} (\bibinfo{year}{2020}), \bibinfo{pages}{igz050}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1093/geroni/igz050}
+\showDOI{\tempurl}
+
+
+\bibitem[Seifert et~al\mbox{.}(2021)]%
+        {seifert2021double}
+\bibfield{author}{\bibinfo{person}{Alexander Seifert},
+  \bibinfo{person}{Shelia~R. Cotten}, {and} \bibinfo{person}{Bo Xie}.}
+  \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{A Double Burden of Exclusion? {D}igital and Social
+  Exclusion of Older Adults in Times of {COVID-19}}.
+\newblock \bibinfo{journal}{\emph{The Journals of Gerontology: Series B}}
+  \bibinfo{volume}{76}, \bibinfo{number}{3} (\bibinfo{year}{2021}),
+  \bibinfo{pages}{e99--e103}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1093/geronb/gbaa098}
+\showDOI{\tempurl}
+
+
+\bibitem[Seifert et~al\mbox{.}(2019)]%
+        {seifert2019designing}
+\bibfield{author}{\bibinfo{person}{Alexander Seifert},
+  \bibinfo{person}{Dominique~Alexandra Reinwand}, {and} \bibinfo{person}{Anna
+  Schlomann}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Designing and Using Digital Mental Health
+  Interventions for Older Adults: Being Aware of Digital Inequality}.
+\newblock \bibinfo{journal}{\emph{Frontiers in Psychiatry}}
+  \bibinfo{volume}{10} (\bibinfo{year}{2019}), \bibinfo{pages}{568}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.3389/fpsyt.2019.00568}
+\showDOI{\tempurl}
+
+
+\bibitem[Smarr et~al\mbox{.}(2014)]%
+        {smarr2014domestic}
+\bibfield{author}{\bibinfo{person}{Cory-Ann Smarr}, \bibinfo{person}{Tracy~L.
+  Mitzner}, \bibinfo{person}{Jenay~M. Beer}, \bibinfo{person}{Akanksha
+  Prakash}, \bibinfo{person}{Tiffany~L. Chen}, \bibinfo{person}{Charles~C.
+  Kemp}, {and} \bibinfo{person}{Wendy~A. Rogers}.}
+  \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{Domestic Robots for Older Adults: Attitudes,
+  Preferences, and Potential}.
+\newblock \bibinfo{journal}{\emph{International Journal of Social Robotics}}
+  \bibinfo{volume}{6}, \bibinfo{number}{2} (\bibinfo{year}{2014}),
+  \bibinfo{pages}{229--247}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1007/s12369-013-0220-0}
+\showDOI{\tempurl}
+
+
+\bibitem[Vaportzis et~al\mbox{.}(2017)]%
+        {vaportzis2017older}
+\bibfield{author}{\bibinfo{person}{Eleftheria Vaportzis},
+  \bibinfo{person}{Maria Giatsi~Clausen}, {and} \bibinfo{person}{Alan~J. Gow}.}
+  \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{Older Adults Perceptions of Technology and Barriers
+  to Interacting with Tablet Computers: A Focus Group Study}.
+\newblock \bibinfo{journal}{\emph{Frontiers in Psychology}}
+  \bibinfo{volume}{8} (\bibinfo{year}{2017}), \bibinfo{pages}{1687}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.3389/fpsyg.2017.01687}
+\showDOI{\tempurl}
+
+
+\bibitem[Venkatesh et~al\mbox{.}(2003)]%
+        {venkatesh2003user}
+\bibfield{author}{\bibinfo{person}{Viswanath Venkatesh},
+  \bibinfo{person}{Michael~G. Morris}, \bibinfo{person}{Gordon~B. Davis}, {and}
+  \bibinfo{person}{Fred~D. Davis}.} \bibinfo{year}{2003}\natexlab{}.
+\newblock \showarticletitle{User Acceptance of Information Technology: Toward a
+  Unified View}.
+\newblock \bibinfo{journal}{\emph{MIS Quarterly}} \bibinfo{volume}{27},
+  \bibinfo{number}{3} (\bibinfo{year}{2003}), \bibinfo{pages}{425--478}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.2307/30036540}
+\showDOI{\tempurl}
+
+
+\bibitem[Vordenberg et~al\mbox{.}(2024)]%
+        {vordenberg2024investigating}
+\bibfield{author}{\bibinfo{person}{Sarah~E. Vordenberg},
+  \bibinfo{person}{Julianna Nichols}, \bibinfo{person}{Vincent~D. Marshall},
+  \bibinfo{person}{Kristie~Rebecca Weir}, {and} \bibinfo{person}{Michael~P.
+  Dorsch}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Investigating Older Adults' Perceptions of {AI}
+  Tools for Medication Decisions: Vignette-Based Experimental Survey}.
+\newblock \bibinfo{journal}{\emph{Journal of Medical Internet Research}}
+  \bibinfo{volume}{26} (\bibinfo{year}{2024}), \bibinfo{pages}{e60794}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.2196/60794}
+\showDOI{\tempurl}
+
+
+\bibitem[Yusif et~al\mbox{.}(2016)]%
+        {yusif2016older}
+\bibfield{author}{\bibinfo{person}{Salifu Yusif}, \bibinfo{person}{Jeffrey
+  Soar}, {and} \bibinfo{person}{Abdul Hafeez-Baig}.}
+  \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Older People, Assistive Technologies, and the
+  Barriers to Adoption: A Systematic Review}.
+\newblock \bibinfo{journal}{\emph{International Journal of Medical
+  Informatics}}  \bibinfo{volume}{94} (\bibinfo{year}{2016}),
+  \bibinfo{pages}{112--116}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1016/j.ijmedinf.2016.07.004}
+\showDOI{\tempurl}
+
+
+\bibitem[Zubatsky et~al\mbox{.}(2020)]%
+        {zubatsky2020using}
+\bibfield{author}{\bibinfo{person}{Max Zubatsky}, \bibinfo{person}{Marla
+  Berg-Weger}, {and} \bibinfo{person}{John Morley}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{Using Telehealth Groups to Combat Loneliness in
+  Older Adults Through {COVID-19}}.
+\newblock \bibinfo{journal}{\emph{Journal of the American Geriatrics Society}}
+  \bibinfo{volume}{68}, \bibinfo{number}{8} (\bibinfo{year}{2020}),
+  \bibinfo{pages}{1678--1679}.
+\newblock
+\urldef\tempurl%
+\url{https://doi.org/10.1111/jgs.16553}
+\showDOI{\tempurl}
+
+
+\end{thebibliography}
